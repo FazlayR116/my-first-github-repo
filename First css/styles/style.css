@@ -1,0 +1,29 @@
+h3{
+    color: blue;
+    /* visibility: hidden; */
+}
+.second{
+    /* display: none; */
+}
+.blog{
+    margin: 20px;
+    padding: 10px;
+    text-align: justify;
+    box-shadow:7px 7px 7px blueviolet;
+}
+.idiat{
+    border: 2px solid tomato;
+    /* display: block; */
+}
+.incident{
+    height: 450px;
+    font-size: large;
+    background-color: pink;
+    /* background-image: url('FOr\ icon.jpeg'); */
+    /* background-repeat: no-repeat; */
+    /* background-repeat: repeat-x; */
+    /* background-size: cover; */
+    /* background-image: url('../Profile.jpeg'); */
+    background-image: url('../Profile.jpeg');
+    background-size: 450px;
+}
